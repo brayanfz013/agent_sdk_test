@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Agente local de administracion de carpeta (LangGraph + llama.cpp en Docker) con UI Chainlit y API FastAPI. Modelo conmutable: local / ollama / vertex."
 requires-python = ">=3.11"
 dependencies = [
-    "langchain>=1.3",
+    "langchain>=1.3.9",
     "langchain-openai>=1.2",
     "langgraph>=1.2",
     "chainlit>=2.11",
